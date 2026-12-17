@@ -4,7 +4,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/galaxyannihilator874-spec/my-management-app?style=flat-square)](https://github.com/galaxyannihilator874-spec/my-management-app/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2B-blue?style=flat-square)](#installation)
-[![License](https://img.shields.io/badge/license-Proprietary-red?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-Proprietary-red?style=flat-square)](https://github.com/galaxyannihilator874-spec/my-management-app/blob/main/LICENSE)
 [![Made with Electron](https://img.shields.io/badge/made%20with-Electron-47848F?style=flat-square&logo=electron&logoColor=white)](#for-developers)
 
 ---
