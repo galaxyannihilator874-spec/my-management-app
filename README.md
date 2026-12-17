@@ -8,6 +8,13 @@
 [![Made with Electron](https://img.shields.io/badge/made%20with-Electron-47848F?style=flat-square&logo=electron&logoColor=white)](#for-developers)
 
 ---
+## License
+
+**Proprietary — Copyright © 2025 ApexLedger. All rights reserved.**
+
+No redistribution, modification, or derivative works without written permission from the author.
+
+See [LICENSE](https://github.com/galaxyannihilator874-spec/my-management-app/blob/main/LICENSE) for the full terms.
 
 ## Overview
 
